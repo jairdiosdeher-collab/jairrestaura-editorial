@@ -1,0 +1,6 @@
+{
+  "name": "JAIRRESTAURA EDITORIAL",
+  "description": "Biblioteca Inteligente de Psicología, Filosofía y Restauración Humana. Centro editorial digital dirigido por el Pastor Psicólogo Jair Hernández.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
